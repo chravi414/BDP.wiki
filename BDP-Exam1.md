@@ -4,6 +4,8 @@
 
 **Student Id : 16296266**
 
+**Team : 2**
+
 **Class Id : 10**
 
 ## 1.HadoopMapReduce Algorithm:
@@ -105,8 +107,16 @@ Finally we build the Jar file for the algorithm and execute it using the Hadoop 
 
 ## Remaining Part of Project 
 
-Please find the other part of BDP project Exam (2,3) from this link [BDP Exam ](https://github.com/Pranathi-07/BDP-ICP1/wiki/Exam1)
+Please find the other parts of Exam (2,3) from these links
 
+[Pranathi Nalluri - Class Id :5](https://github.com/Pranathi-07/BDP-ICP1/wiki/Exam1)
+
+[Sowmya Reddy Katukuri - Class Id: 2](https://github.com/Pranathi-07/BDP-ICP1/wiki/Exam1)
+
+[Anmisha Brahmadevara- Class Id: 14](https://github.com/Pranathi-07/BDP-ICP1/wiki/Exam1)
+
+
+[Source Code Link](https://github.com/Pranathi-07/BDP-Exam)
 
 ## Part 4
 
