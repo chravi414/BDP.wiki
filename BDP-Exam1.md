@@ -10,7 +10,7 @@
 
 Implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Hadoop.
 
-Implementation Algorithm:
+**Implementation Algorithm:
 
 ![1](https://github.com/chravi414/BDP/blob/master/Project/Images/1.jpg)
 
