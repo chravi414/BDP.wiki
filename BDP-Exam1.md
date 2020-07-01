@@ -105,5 +105,30 @@ Finally we build the Jar file for the algorithm and execute it using the Hadoop 
 
 ## Remaining Part of Project 
 
-Please find the other part of BDP project from this link [BDP Exam ](https://github.com/Pranathi-07/BDP-ICP1/wiki/Exam1)
+Please find the other part of BDP project Exam (2,3) from this link [BDP Exam ](https://github.com/Pranathi-07/BDP-ICP1/wiki/Exam1)
+
+
+## Part 4
+
+### Idea of Project:
+
+The basic idea of project is to implement the Hadoop Mapreduce algorithm for finding out the Mutual friends of Facebook, Analysis of youtube Dataset, Executing the HIVE & SOLR queries in the Zomato Dataset.
+
+### Usage of Project:
+
+By Implementing the Mapreduce algorithm on Facebbok friends, we can reduce the effort of calcluating it every time when a user visit the profile of another user.And we can analyze the data of youtube from which we can get the insights of Top categories and tap rated videos and using this analysis we can provide the recommendations.
+
+### Part of Project I worked on:
+
+I worked on implementing the Mapreduce algorithm for finding out the Mutual friends of Facebook.
+
+One common processing request in facebook is the showing the count of Mutual friends when we visit someone's profile which will be a constant value and implementing it once and storing the result will reduce time to calculate everytime.
+
+### Challenges Faced:
+
+There are no much challenges faced during this implementation. One thing it took more time is implementing the mapper where we need to combine the current user with every friend in the list and remaining friends as the value.
+
+### Integrations:
+
+As we worked on the individual tasks of the project we didn't get the problem of integration.
 
