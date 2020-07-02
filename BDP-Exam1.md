@@ -14,7 +14,7 @@ Implement MapReduce algorithm for finding Facebook common friends problem and ru
 
 **Implementation Algorithm:
 
-![1](https://github.com/chravi414/BDP/blob/master/Project/Images/1.jpg)
+![1](https://github.com/chravi414/BDP/blob/master/Project/Images/Screenshot%20(60).png)
 
 ### Finding  Facebook  common  friends:
 
