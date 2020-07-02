@@ -107,7 +107,7 @@ Finally we build the Jar file for the algorithm and execute it using the Hadoop 
 
 ## Remaining Part of Project 
 
-Please find the other parts of Exam (2,3) from these links
+Please find the contributions of other team members from these links
 
 [Pranathi Nalluri - Class Id :5](https://github.com/Pranathi-07/BDP-ICP1/wiki/Exam1)
 
