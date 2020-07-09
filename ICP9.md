@@ -46,6 +46,10 @@ We defined the Mergesort method which divides the given list into two halves unt
 
 We defined a Graph using the Map with vertex and its link nodes as list. A method DFS is defined which takes the starting node , Graph as arguments and executes the inner method recursively until all the vertices are traversed.
 
+![1](https://github.com/chravi414/BDP/blob/master/ICP9/Images/Screenshot%20(147).png)
+
+![1](https://github.com/chravi414/BDP/blob/master/ICP9/Images/Screenshot%20(148).png)
 
 ### Output:
 
+![1](https://github.com/chravi414/BDP/blob/master/ICP9/Images/Screenshot%20(149).png)
