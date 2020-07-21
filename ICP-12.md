@@ -4,7 +4,9 @@ In this ICP, we worked on implementing Graph Frames and GraphX using Spark.
 
 ## Part 1: GraphFrames in Pyspark
 
-### 1. We import the dataset as a csv file and created the data frame and modified few parts of the data and then created vertices, edges using the data.
+### 1. Creating Graph
+
+We imported the dataset as a csv file and created the data frame and modified few parts of the data and then created vertices, edges using the data.
 
 Finally we created the Graph using those vertices and edges.
 
