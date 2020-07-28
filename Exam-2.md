@@ -110,3 +110,40 @@ The output of mapper will be given to the Reducer and in the reducer, we combine
 
 ![1](https://github.com/chravi414/BDP/blob/master/Exam2/Documentation/Task%201/Screenshot%20(311).png)
 
+
+## Remaining Part of Project 
+
+Please find the contributions of other team members from these links
+
+[Pranathi Nalluri - Class Id :5](https://github.com/Pranathi-07/BDP-ICP1/wiki/Exam2)
+
+[Sowmya Reddy Katukuri - Class Id: 2]
+
+[Anmisha Brahmadevara- Class Id: 14]
+
+
+[Source Code Link](https://github.com/Pranathi-07/BDP-Exam)
+
+## Part 4
+
+### Idea of Project:
+
+The basic idea of project is to implement the Hadoop Mapreduce algorithm for finding out the Mutual friends of Facebook using Spark, Executing different queries on the Spark Dataframes, Spark RDD's and Streaming the Twitter Data & finding the word count on the tweet data, Performing the algorithms like Page Rank on the given dataset.
+ 
+### Usage of Project:
+
+By Implementing the Mapreduce algorithm on Facebook friends, we can reduce the effort of calculating it every time when a user visit the profile of another user.
+
+### Part of Project I worked on:
+
+I worked on implementing the Mapreduce algorithm for finding out the Mutual friends of Facebook using the Spark.
+
+One common processing request in facebook is the showing the count of Mutual friends when we visit someone's profile which will be a constant value and implementing it once and storing the result will reduce time to calculate everytime.
+
+### Challenges Faced:
+
+There are no much challenges faced during this implementation. One thing it took more time is implementing the mapper where we need to combine the current user with every friend in the list and remaining friends as the value.
+
+### Integrations:
+
+We didn't face the problems of integration as we worked on individual tasks.
