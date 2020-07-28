@@ -10,7 +10,7 @@
 
 **Class Id : 10**
 
-## 1. Hadoop MapReduce Algorithm 
+## 1. Hadoop MapReduce Algorithm - Apache Spark
 
 a) Implement MapReduce algorithm for finding Facebook common friends' problem and run the MapReduce job on Apache Spark. 
 
