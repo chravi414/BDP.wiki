@@ -117,12 +117,12 @@ Please find the contributions of other team members from these links
 
 [Pranathi Nalluri - Class Id :5](https://github.com/Pranathi-07/BDP-ICP1/wiki/Exam2)
 
-[Sowmya Reddy Katukuri - Class Id: 2]
+[Sowmya Reddy Katukuri - Class Id: 2](https://github.com/sowmyareddy14/BDP-EXAM-2/wiki/Exam-2)
 
-[Anmisha Brahmadevara- Class Id: 14]
+[Anmisha Brahmadevara- Class Id: 14](https://github.com/anmisha25/bdpexam2/wiki)
 
 
-[Source Code Link](https://github.com/Pranathi-07/BDP-Exam)
+[Source Code Link](https://github.com/chravi414/BDP/Exam-2)
 
 ## Part 5
 
