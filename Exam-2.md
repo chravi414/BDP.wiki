@@ -122,7 +122,7 @@ Please find the contributions of other team members from these links
 [Anmisha Brahmadevara- Class Id: 14](https://github.com/anmisha25/bdpexam2/wiki)
 
 
-[Source Code Link](https://github.com/chravi414/BDP/Exam-2)
+[Source Code Link](https://github.com/chravi414/BDP/tree/master/Exam2)
 
 ## Part 5
 
